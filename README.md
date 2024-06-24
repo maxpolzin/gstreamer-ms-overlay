@@ -79,3 +79,19 @@ This should show you a fairly extensive list of options and details:
 ```bash
 gst-inspect-1.0 msoverlay
 ```
+
+## Author & License
+
+LGPL-2.1 or whatever newer license GStreamer uses. Please see the LICENSE file for the full text.
+
+Please see the upstream project for a full list of authors, at:
+
+https://gitlab.freedesktop.org/gstreamer/gstreamer
+
+Modifications done specific to this plugin by Stefan Hamminga <stefan@rbts.co> / [rbts.co](https://rbts.co).
+
+## Repository
+
+The project can be found here:
+
+https://git.rbts.co/os/gstreamer-ms-overlay
