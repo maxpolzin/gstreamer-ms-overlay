@@ -94,4 +94,4 @@ Modifications done specific to this plugin by Stefan Hamminga <stefan@rbts.co> /
 
 The project can be found here:
 
-https://git.rbts.co/os/gstreamer-ms-overlay
+https://git.rbts.co/rbts.co/gstreamer-ms-overlay
